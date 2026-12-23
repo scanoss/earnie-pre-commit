@@ -1,26 +1,26 @@
 {
-  "version": "0.19.0",
-  "release_base_url": "https://github.com/scanoss/earnie-cli/releases/download/v0.19.0",
+  "version": "0.19.1",
+  "release_base_url": "https://github.com/scanoss/earnie-cli/releases/download/v0.19.1",
   "archives": {
     "darwin_amd64": {
-      "name": "earnie_0.19.0_darwin_amd64.tar.gz",
-      "sha256": "c38e445afceaff9e5196dd534366a71ce3be546e6e3cac29397732d61c181308"
+      "name": "earnie_0.19.1_darwin_amd64.tar.gz",
+      "sha256": "e797904dac2d3a00ac4d20607102252729d0dea5bdece46257e629f2fc4d1c5d"
     },
     "darwin_arm64": {
-      "name": "earnie_0.19.0_darwin_arm64.tar.gz",
-      "sha256": "2bc3d8999f91b1965ca39688d63256cb9874635703c7d4f2413f5a7be23f53ff"
+      "name": "earnie_0.19.1_darwin_arm64.tar.gz",
+      "sha256": "fb17b8502069bd90704329ed744b152b847aa7592ba823310617227f94e720ab"
     },
     "linux_amd64": {
-      "name": "earnie_0.19.0_linux_amd64.tar.gz",
-      "sha256": "98d5b8f7dfab65e9fe383d3778d0c663873a975d848fd65c78a85b775782fb21"
+      "name": "earnie_0.19.1_linux_amd64.tar.gz",
+      "sha256": "4cc17b6c7e103f82462f1e902d6532d93a795bd00168cfaddda4dd153ed8aa88"
     },
     "linux_arm64": {
-      "name": "earnie_0.19.0_linux_arm64.tar.gz",
-      "sha256": "3976a17da0dcddd8342fd978f1a8d303f72852636b9e328bda970949c93c1a9d"
+      "name": "earnie_0.19.1_linux_arm64.tar.gz",
+      "sha256": "58198cc77e66b88ce2fa3b41a18fef580d2e41c2ea21a21cf16f0808817978c0"
     },
     "windows_amd64": {
-      "name": "earnie_0.19.0_windows_amd64.zip",
-      "sha256": "f76110ea915c1d4c1e2b53aff2039d880afebfa3cc2818081ba9d116dbd3866e"
+      "name": "earnie_0.19.1_windows_amd64.zip",
+      "sha256": "e072b842ab4345815d61503b440b79a93ec38d4905be075a0d3510ae1a78a784"
     }
   }
 }
